@@ -1,0 +1,6 @@
+services:
+  billigcola:
+    image: ghcr.io/viking11/billigcola:latest
+    build: .
+    env_file: .env
+    restart: unless-stopped
